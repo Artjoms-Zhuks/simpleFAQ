@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Help Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="faq-wrap">
+    <div class="faq-header">
+      <span class="faq-badge">Help Center</span>
+      <h1 class="faq-title">Frequently Asked<br>questions</h1>
+      <p class="faq-subtitle">Find answers to frequently asked questions about the product. If you can’t find what you’re looking for, please contact us.</p>
+    </div>
+
+    <input class="faq-search" type="text" placeholder="Поиск по вопросам..." id="searchInput" />
+
+    <div class="faq-cats" id="cats">
+      <button class="cat-btn active" data-cat="all">All</button>
+      <button class="cat-btn" data-cat="start">Getting Started</button>
+      <button class="cat-btn" data-cat="billing">Payment</button>
+      <button class="cat-btn" data-cat="account">Account</button>
+      <button class="cat-btn" data-cat="integrations">Integrations</button>
+    </div>
+
+    <div id="faqList"></div>
+    <p class="no-results" id="noResults">No results were found for your search.</p>
+
+    <div class="faq-footer">
+      <p class="footer-text">Can't find the answer to your question?</p>
+      <a class="footer-btn" href="mailto:support@yourproduct.com">Contact Support →</a>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
